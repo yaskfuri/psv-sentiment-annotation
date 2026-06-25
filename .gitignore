@@ -1,0 +1,8 @@
+.venv/
+.streamlit/secrets.toml
+service_account.json
+__pycache__/
+*.pyc
+
+data/survey_responses.csv
+data/post_comments.json
