@@ -131,8 +131,6 @@ with st.form("survey_form"):
 
 if submitted:
     response_df = pd.DataFrame(responses)
-    st.write("Service account:", st.secrets["connections"]["gsheets"]["client_email"])
-    st.write("Spreadsheet:", SPREADSHEET_URL)
 
     try:
         existing_data = conn.read(
